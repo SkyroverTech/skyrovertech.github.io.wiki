@@ -1,6 +1,6 @@
-### Project Description
-
 ![](https://github.com/SkyroverTech/skyrovertech.github.io/blob/master/img/wiki/APMC.png)
+
+### Project Description
 
 A UAV can be controlled well with traditional RC communication, but also with its distance limited. Here we use companion computer(BPI-M2 or Odroid, which is a single board computer that can be used on UAV) to control Pixhawk directly, and then companion computer get feedback and data from it. As the companion computer is a whole functional computer, the data it received can be stored or send to server through 4G LTE dongle, and that's how we break the limit of distance in RC.
 
